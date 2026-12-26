@@ -4,7 +4,8 @@ import tailwindcss from '@tailwindcss/vite'
 
 
 // https://vite.dev/config/
+// Vercel serves from the domain root; GitHub Pages serves from /portfolio-v2/
 export default defineConfig({
   plugins: [react(), tailwindcss()],
-  base: '/',  
+  base: process.env.VERCEL ? '/' : '/portfolio-v2/',
 })
