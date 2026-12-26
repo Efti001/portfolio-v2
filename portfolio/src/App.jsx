@@ -3,6 +3,7 @@ import { motion as Motion } from "motion/react";
 import { profile, about, stats, experience, projects, skills } from "./data";
 import {
   PixelCrestIcon,
+  ChibiAssassinIcon,
   GitHubIcon,
   LinkedInIcon,
   MailIcon,
@@ -182,9 +183,18 @@ function Hero() {
           transition={{ duration: 0.6, ease: "easeOut" }}
           className="lg:col-span-8"
         >
-          <div className="mb-5 inline-flex max-w-full flex-wrap items-center gap-2.5 border-2 border-amber-400/60 bg-amber-400/10 px-3 py-2 font-arcade text-[9px] sm:text-[10px] uppercase tracking-wider text-amber-300">
-            <span className="animate-blink text-rose-400">▶</span>
-            <span>INSERT COIN · ANIMUS ARCADE</span>
+          <div className="mb-5 inline-flex flex-col items-start">
+            {/* Cute waving pixel Assassin chibi perched right on top of the badge */}
+            <div className="mb-[-4px] ml-2 flex items-end gap-2">
+              <ChibiAssassinIcon className="chibi-bob h-12 w-12 drop-shadow-[0_0_10px_rgba(0,245,255,0.4)] sm:h-14 sm:w-14" />
+              <span className="mb-2 border-2 border-cyan-400/70 bg-[#120d24] px-2 py-0.5 font-arcade text-[8px] text-cyan-300 shadow-[2px_2px_0_#ff2a5f]">
+                HI!
+              </span>
+            </div>
+            <div className="inline-flex max-w-full flex-wrap items-center gap-2.5 border-2 border-amber-400/60 bg-amber-400/10 px-3 py-2 font-arcade text-[9px] sm:text-[10px] uppercase tracking-wider text-amber-300">
+              <span className="animate-blink text-rose-400">▶</span>
+              <span>INSERT COIN · ANIMUS ARCADE</span>
+            </div>
           </div>
 
           <div className="flex items-center gap-4">
