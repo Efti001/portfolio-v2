@@ -157,7 +157,7 @@ function Hero() {
           </h1>
 
           <p className="mt-6 font-mono text-sm font-bold uppercase tracking-[0.2em] text-rose-400 sm:text-base">
-            // {profile.role} · {profile.location}
+            // {profile.role}
           </p>
 
           <p className="mt-4 max-w-xl text-base leading-relaxed text-slate-300 sm:text-lg">
@@ -293,15 +293,21 @@ function Experience() {
                     {e.seq}
                   </span>
                   <span className="text-cyan-300">{e.period}</span>
-                  <span className="text-slate-500">· {e.place}</span>
                 </div>
 
                 <h3 className="text-lg font-bold text-white sm:text-xl">
                   {e.title} <span className="text-amber-300">@ {e.org}</span>
                 </h3>
 
-                {e.description && (
-                  <p className="mt-2.5 leading-relaxed text-slate-300">{e.description}</p>
+                {e.bullets?.length > 0 && (
+                  <ul className="mt-3 space-y-2 text-sm leading-relaxed text-slate-300 sm:text-base">
+                    {e.bullets.map((b) => (
+                      <li key={b} className="flex gap-2.5">
+                        <span className="mt-1.5 h-1.5 w-1.5 shrink-0 bg-cyan-400" />
+                        <span>{b}</span>
+                      </li>
+                    ))}
+                  </ul>
                 )}
               </div>
             </Motion.li>
