@@ -10,7 +10,7 @@ export const profile = {
 
 export const about = [
   "I'm a Software Engineer at Deloitte and an Information Technology graduate from the University of Central Florida. I build internal Python/AWS/SQL tools, automated onboarding workflows, and Power BI analytics dashboards supporting federal healthcare operations.",
-  "Outside of work, I build full-stack web apps and mobile projects like Noor Salah (an offline-first Android app in Kotlin & Jetpack Compose) and keep sharp on algorithms via NeetCode.",
+  "Outside of work, I build full-stack web apps and mobile projects like Noor Salah, an offline-first Android app in Kotlin & Jetpack Compose.",
 ];
 
 export const stats = [
@@ -76,14 +76,6 @@ export const projects = [
   },
   {
     code: "MEM-03",
-    title: "Task Manager Inventory",
-    description:
-      "Full-stack web app for employee task and inventory workflows with interactive dashboards, Express.js CRUD APIs, PostgreSQL, and JWT role-based access control.",
-    stack: ["JavaScript", "React", "TailwindCSS", "Node.js", "PostgreSQL"],
-    accent: "bg-amber-400",
-  },
-  {
-    code: "MEM-04",
     title: "Airline Database System",
     description:
       "Normalized relational database supporting flight bookings, customer records, and schedules, with complex SQL reporting queries and an ER diagram.",
@@ -91,22 +83,13 @@ export const projects = [
     accent: "bg-emerald-400",
   },
   {
-    code: "MEM-05",
+    code: "MEM-04",
     title: "JobCord",
     description:
       "A Discord bot that sends job application reminders directly in chat so you never miss a follow-up.",
     stack: ["Node.js", "Discord API", "MongoDB"],
     source: "https://github.com/Efti001/JobCord",
     accent: "bg-purple-400",
-  },
-  {
-    code: "MEM-06",
-    title: "NeetCode Solutions",
-    description:
-      "Solutions to data structures and algorithms problems from NeetCode.io in Python, Go, and JavaScript.",
-    stack: ["Python", "Go", "JavaScript"],
-    source: "https://github.com/Efti001/neetcode-submissions-8eeeog4j",
-    accent: "bg-sky-400",
   },
 ];
 

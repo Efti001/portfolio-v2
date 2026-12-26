@@ -325,7 +325,7 @@ function ProjectCard({ p, i }) {
       transition={{ ...fadeUp.transition, delay: (i % 3) * 0.07 }}
       className={`arcade-card group relative flex flex-col border-2 bg-[#120d24]/95 p-6 ${
         p.featured
-          ? "border-cyan-400/70 md:col-span-2"
+          ? "border-cyan-400/70 md:col-span-3"
           : "border-white/15 hover:border-cyan-400/70"
       }`}
     >
