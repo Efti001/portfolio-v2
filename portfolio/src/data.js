@@ -72,6 +72,7 @@ export const projects = [
     description:
       "Live classroom collaboration platform built with a team of 4 for real-time instructor broadcasts, student messaging, JWT auth, and PostgreSQL persistence.",
     stack: ["TypeScript", "React", "Node.js", "TailwindCSS", "PostgreSQL", "AWS"],
+    demo: "https://ishout.party",
     accent: "bg-rose-500",
   },
   {

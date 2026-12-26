@@ -1,9 +1,10 @@
 import { useEffect, useState } from "react";
 import { motion as Motion } from "motion/react";
 import { profile, about, stats, experience, projects, skills } from "./data";
+import chibiBody from "./assets/chibi-body.png";
+import chibiHand from "./assets/chibi-hand.png";
 import {
   PixelCrestIcon,
-  ChibiAssassinIcon,
   GitHubIcon,
   LinkedInIcon,
   MailIcon,
@@ -184,14 +185,26 @@ function Hero() {
           className="lg:col-span-8"
         >
           <div className="mb-5 inline-flex flex-col items-start">
-            {/* Cute waving pixel Assassin chibi perched right on top of the badge */}
-            <div className="mb-[-4px] ml-2 flex items-end gap-2">
-              <ChibiAssassinIcon className="chibi-bob h-12 w-12 drop-shadow-[0_0_10px_rgba(0,245,255,0.4)] sm:h-14 sm:w-14" />
-              <span className="mb-2 border-2 border-cyan-400/70 bg-[#120d24] px-2 py-0.5 font-arcade text-[8px] text-cyan-300 shadow-[2px_2px_0_#ff2a5f]">
+            {/* Sneaky Assassin chibi tilted behind HI!, peeking out to wave then hiding back */}
+            <div className="relative ml-10 h-16 sm:h-20 flex items-end">
+              <div className="chibi-peek pointer-events-none absolute -left-8 bottom-[-18px] z-10 h-20 sm:h-24 select-none drop-shadow-[0_6px_14px_rgba(0,245,255,0.28)]">
+                <img
+                  src={chibiHand}
+                  alt=""
+                  aria-hidden="true"
+                  className="chibi-hand-wave absolute inset-0 h-full w-full object-contain"
+                />
+                <img
+                  src={chibiBody}
+                  alt="Peeking Assassin chibi waving hi"
+                  className="relative h-full w-auto object-contain"
+                />
+              </div>
+              <span className="relative z-20 mb-1.5 border-2 border-cyan-400 bg-[#120d24] px-3.5 py-1.5 font-arcade text-[10px] text-cyan-300 shadow-[3px_3px_0_#ff2a5f]">
                 HI!
               </span>
             </div>
-            <div className="inline-flex max-w-full flex-wrap items-center gap-2.5 border-2 border-amber-400/60 bg-amber-400/10 px-3 py-2 font-arcade text-[9px] sm:text-[10px] uppercase tracking-wider text-amber-300">
+            <div className="relative z-20 inline-flex max-w-full flex-wrap items-center gap-2.5 border-2 border-amber-400/60 bg-[#1a1326] px-3 py-2 font-arcade text-[9px] sm:text-[10px] uppercase tracking-wider text-amber-300">
               <span className="animate-blink text-rose-400">▶</span>
               <span>INSERT COIN · ANIMUS ARCADE</span>
             </div>
@@ -403,6 +416,16 @@ function ProjectCard({ p, i }) {
           >
             <GitHubIcon className="h-4 w-4" />
           </a>
+        ) : p.demo ? (
+          <a
+            href={p.demo}
+            target="_blank"
+            rel="noreferrer"
+            aria-label={`${p.title} live demo`}
+            className="shrink-0 border-2 border-cyan-400/40 bg-[#090614] p-2 text-cyan-300 transition hover:border-cyan-300 hover:text-white"
+          >
+            <ArrowUpRightIcon className="h-4 w-4" />
+          </a>
         ) : (
           <span title="Locked / Private repo" className="shrink-0 border-2 border-white/10 bg-[#090614] p-2 text-slate-500">
             <LockIcon className="h-4 w-4" />
@@ -424,16 +447,31 @@ function ProjectCard({ p, i }) {
         ))}
       </ul>
 
-      {p.source && (
-        <a
-          href={p.source}
-          target="_blank"
-          rel="noreferrer"
-          className="mt-5 inline-flex items-center gap-1.5 font-arcade text-[10px] uppercase text-amber-300 transition hover:text-cyan-300"
-        >
-          ▶ Inspect Code
-          <ArrowUpRightIcon className="h-4 w-4 transition group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
-        </a>
+      {(p.demo || p.source) && (
+        <div className="mt-5 flex flex-wrap items-center gap-4">
+          {p.demo && (
+            <a
+              href={p.demo}
+              target="_blank"
+              rel="noreferrer"
+              className="inline-flex items-center gap-1.5 font-arcade text-[10px] uppercase text-cyan-300 transition hover:text-amber-300"
+            >
+              ▶ Live Demo
+              <ArrowUpRightIcon className="h-4 w-4 transition group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
+            </a>
+          )}
+          {p.source && (
+            <a
+              href={p.source}
+              target="_blank"
+              rel="noreferrer"
+              className="inline-flex items-center gap-1.5 font-arcade text-[10px] uppercase text-amber-300 transition hover:text-cyan-300"
+            >
+              ▶ Inspect Code
+              <ArrowUpRightIcon className="h-4 w-4 transition group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
+            </a>
+          )}
+        </div>
       )}
     </Motion.article>
   );
