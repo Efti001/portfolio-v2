@@ -2,7 +2,7 @@
 
 My personal developer portfolio blending an **Assassin's Creed Animus HUD** with a **retro arcade cabinet** aesthetic — built with React, Vite, Tailwind CSS v4, and Motion.
 
-[![Live Site](https://img.shields.io/badge/Live%20Site-GitHub%20Pages-00f5ff?style=for-the-badge&logo=githubpages&logoColor=090614)](https://efti001.github.io/portfolio-v2/)
+[![Live Site](https://img.shields.io/badge/Live%20Site-morshed--a.vercel.app-00f5ff?style=for-the-badge&logo=vercel&logoColor=090614)](https://morshed-a.vercel.app) [![GitHub Pages](https://img.shields.io/badge/Mirror-GitHub%20Pages-ff2a5f?style=for-the-badge&logo=githubpages&logoColor=white)](https://efti001.github.io/portfolio-v2/)
 [![React](https://img.shields.io/badge/React-19-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://react.dev/)
 [![Vite](https://img.shields.io/badge/Vite-7-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://vite.dev/)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
