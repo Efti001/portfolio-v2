@@ -22,7 +22,7 @@ My personal developer portfolio blending an **Assassin's Creed Animus HUD** with
 - **Frontend:** React 19, Tailwind CSS v4, Motion (`motion/react`)
 - **Build & Tooling:** Vite 7, ESLint
 - **Hosting:** Vercel & GitHub Pages
-
+<!-- 
 ## 🚀 Local Development
 
 ```bash
@@ -38,7 +38,7 @@ cd portfolio
 npm run lint
 npm run build
 npm run preview
-```
+``` -->
 
 ---
 
